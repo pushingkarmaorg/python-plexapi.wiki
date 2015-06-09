@@ -6,7 +6,7 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[my.plexapp.com/users/sign_in.xml]] - Sign into Plex; Get an Auth Token.
 * [[plex.tv/api/resources?includeHttps=1]] - List Plex resources we can connect to.
 
-#### Plex Media Server ####
+## Plex Media Server ##
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/myplex/account]] - Display myPlex account details.
 * [[/status/sessions]] - List currently playing items.
@@ -19,7 +19,7 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/clean/bundles]] - Clean library bundles (maintenance task).
 * [[/library/optimize]] - Optimize library items (maintenance task).
 
-#### General Library Section ####
+## Library Sections ##
 * [[/library/sections/all/refresh]] - Refresh all library items.
 * [[/library/sections]] - List all library sections (note the section keys).
 * [[/library/sections/&lt;key&gt;/all]] - List items in a section.
@@ -47,7 +47,7 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 #### Show Library Section ####
 * [[/library/sections/&lt;key&gt;/recentlyViewedShows]] - List recently viewed shows.
 
-#### General Video ####
+## Videos ##
 * [[/&lt;key&gt;/analyze]] - Analyze a video.
 * [[/video/:/transcode/universal/start]] - Start streaming video.
 * [[/:/scrobble]] - Mark video watched.
@@ -58,7 +58,7 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/metadata/&lt;ratingKey&gt;/allLeaves]] - List all episodes.
 * [[/library/metadata/&lt;ratingKey&gt;/refresh]] - Refresh library.
 
-#### Plex Client (via Plex Media Server) ####
+## Plex Client (via Plex Media Server) ##
 * [[/system/players/navigation/moveUp/&lt;path&gt;]] - Nav Up
 * [[/system/players/navigation/moveDown/&lt;path&gt;]] - Nav Down
 * [[/system/players/navigation/moveLeft/&lt;path&gt;]] - Nav Left
