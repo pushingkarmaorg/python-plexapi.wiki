@@ -59,4 +59,15 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/metadata/&lt;ratingKey&gt;/refresh]] - Refresh library.
 
 #### Plex Client (via Plex Media Server) ####
-* [[/system/players/navigation/moveUp/&lt;path&gt;]]
+* [[/system/players/navigation/moveUp/&lt;path&gt;]] - Nav Up
+* [[/system/players/navigation/moveDown/&lt;path&gt;]] - Nav Down
+* [[/system/players/navigation/moveLeft/&lt;path&gt;]] - Nav Left
+* [[/system/players/navigation/moveRight/&lt;path&gt;]] - Nav Right
+* [[/system/players/navigation/pageUp/&lt;path&gt;]] - Page Up
+* [[/system/players/navigation/pageDown/&lt;path&gt;]] - Page Down
+* [[/system/players/navigation/nextLetter/&lt;path&gt;]] - Next Letter
+* [[/system/players/navigation/previousLetter/&lt;path&gt;]] - Prev Letter
+* [[/system/players/navigation/select/&lt;path&gt;]] - Select
+* [[/system/players/navigation/back/&lt;path&gt;]] - Back
+* [[/system/players/navigation/contextMenu/&lt;path&gt;]] - Context Menu
+* [[/system/players/navigation/toggleOSD/&lt;path&gt;]] - Toggle OSD
