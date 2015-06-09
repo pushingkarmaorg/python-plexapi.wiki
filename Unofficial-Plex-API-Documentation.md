@@ -2,7 +2,7 @@ Thought this would be a good place to document the various API features I have f
 
 Some APIs require more parameters than others. Most all API calls require X-Plex-Token to be set in either the GET or POST arguments. You can get the token from the sign_in URL below.
 
-#### MyPlex (pages hosted on plex.tv) ####
+#### MyPlex (hosted on plex.tv) ####
 * [[my.plexapp.com/users/sign_in.xml]] - Sign into Plex; Get an Auth Token.
 * [[plex.tv/api/resources?includeHttps=1]] - List Plex resources we can connect to.
 
@@ -32,3 +32,11 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/sections/&lt;key&gt;/analyze]] - Analyze library section.
 * [[/library/sections/&lt;key&gt;/emptyTrash]] - Empty Trash.
 * [[/library/sections/&lt;key&gt;/refresh]] - Refresh items in section.
+
+#### Movie Library Section ####
+* [[/library/sections/&lt;key&gt;/actor]] - List items by actor.
+* [[/library/sections/&lt;key&gt;/country]] - List items by country.
+* [[/library/sections/&lt;key&gt;/decade]] - List items by decade.
+* [[/library/sections/&lt;key&gt;/director]] - List items by director.
+* [[/library/sections/&lt;key&gt;/rating]] - List items by rating.
+* [[/library/sections/&lt;key&gt;/resolution]] - List items by resolution.
