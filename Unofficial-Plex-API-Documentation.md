@@ -10,3 +10,8 @@ Pages hosted on the plex.tv website.
 
 ### Plex Media Server ###
 * [[/]] - API Root, show details of the server, who is logged in, etc.
+* [[/search]] - Search for a title in all libraries.
+* [[/library]] - Root library API, not much going on here.
+* [[/library/all]] - List or filter item in all library sections.
+* [[/library/sections]] - List all library sections (note the section ids).
+* [[/library/sections/<sectionid>/all]] - List or filter items in a particular section.
