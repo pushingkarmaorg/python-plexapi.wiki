@@ -1,9 +1,9 @@
 Thought this would be a good place to document the various API features I have found when writing this API to help others out. So without further adieu lets, begin.
 
 ## MyPlex (hosted on plex.tv) ##
-* [[my.plexapp.com/users/sign_in.xml|Plex Sign In]] - Sign into Plex; Get an Auth Token.
-* [[plex.tv/api/resources]] - List Plex resources we can connect to.
-* [[plex.tv/api/servers]] - List Severs (possibly deprecated now, use resources above)
+* [[my.plexapp.com/users/sign_in.xml|myPlex Sign In]] - Sign into Plex; Get an Auth Token.
+* [[plex.tv/api/resources|myPlex Resources]] - List Plex resources we can connect to.
+* [[plex.tv/api/servers|myPlex Servers]] - List Severs (possibly deprecated now, use resources above)
 
 ## API Request Headers ##
 Some APIs require more parameters than others. I found providing all of the following has given me good results.
