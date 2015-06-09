@@ -43,3 +43,9 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 
 #### Show Library Section ####
 * [[/library/sections/&lt;key&gt;/recentlyViewedShows]] - List recently viewed shows.
+
+#### Videos ####
+* [[/&lt;key&gt;/analyze]] - Analyze a video.
+* [[/video/:/transcode/universal/start]] - Start streaming video.
+* [[/:/scrobble]] - Mark video watched.
+* [[/:/unscrobble]] - Mark video unwatched.
