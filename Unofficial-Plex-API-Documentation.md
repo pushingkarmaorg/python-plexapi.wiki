@@ -12,12 +12,14 @@ Pages hosted on the plex.tv website.
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/search]] - Search for a title in all libraries.
 * [[/library]] - Root library API, not much going on here.
-* [[/library/clean/bundles]] - Clean library bundles (maintenance task).
-* [[/library/optimize]] - Optimize library items (maintenance task).
-* [[/library/sections/all/refresh]] - Refresh all library items.
 * [[/library/all]] - List items in all library sections.
 * [[/library/onDeck]] - List on deck items in all library sections.
 * [[/library/recentlyAdded]] - List recently added items in all library sections.
+* [[/library/clean/bundles]] - Clean library bundles (maintenance task).
+* [[/library/optimize]] - Optimize library items (maintenance task).
+
+#### General Library Section ####
+* [[/library/sections/all/refresh]] - Refresh all library items.
 * [[/library/sections]] - List all library sections (note the section keys).
 * [[/library/sections/&lt;key&gt;/all]] - List items in a section.
 * [[/library/sections/&lt;key&gt;/newest]] - List newest items in a section.
@@ -29,3 +31,6 @@ Pages hosted on the plex.tv website.
 * [[/library/sections/&lt;key&gt;/firstCharacter]] - List items by first character.
 * [[/library/sections/&lt;key&gt;/genre]] - List items by genre.
 * [[/library/sections/&lt;key&gt;/year]] - List items by year.
+* [[/library/sections/&lt;key&gt;/analyze]] - Analyze library section.
+* [[/library/sections/&lt;key&gt;/emptyTrash]] - Empty Trash.
+* [[/library/sections/&lt;key&gt;/refresh]] - Refresh items in section.
