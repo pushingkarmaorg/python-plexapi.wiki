@@ -40,3 +40,6 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/sections/&lt;key&gt;/director]] - List items by director.
 * [[/library/sections/&lt;key&gt;/rating]] - List items by rating.
 * [[/library/sections/&lt;key&gt;/resolution]] - List items by resolution.
+
+#### Show Library Section ####
+* [[/library/sections/&lt;key&gt;/recentlyViewedShows]] - List recently viewed shows.
