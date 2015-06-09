@@ -1,1 +1,1 @@
-Welcome to the python-plexapi wiki!
+[[Unofficial Plex API Documentation]]
