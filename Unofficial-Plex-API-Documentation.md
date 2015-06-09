@@ -19,9 +19,9 @@ Pages hosted on the plex.tv website.
 * [[/library/onDeck]] - List or filter on deck items in all library sections.
 * [[/library/recentlyAdded]] - List or filter recently added items in all library sections.
 * [[/library/sections]] - List all library sections (note the section keys).
-* [[/library/sections/&lt;sectionkey&gt;/all]] - List or filter items in a particular section.
-* [[/library/sections/&lt;sectionkey&gt;/newest]] - List or filter newest items in a particular section.
-* [[/library/sections/&lt;sectionkey&gt;/onDeck]] - List or filter on deck items in a particular section.
-* [[/library/sections/&lt;sectionkey&gt;/recentlyAdded]] - List or filter recently added items in a particular section.
-* [[/library/sections/&lt;sectionkey&gt;/recentlyViewed]] - List or filter recently viewed items in a particular section.
-* [[/library/sections/&lt;sectionkey&gt;/unwatched]] - List or filter unwatched items in a particular section.
+* [[/library/sections/&lt;key&gt;/all]] - List or filter items in a section.
+* [[/library/sections/&lt;key&gt;/newest]] - List or filter newest items in a section.
+* [[/library/sections/&lt;key&gt;/onDeck]] - List or filter on deck items in a section.
+* [[/library/sections/&lt;key&gt;/recentlyAdded]] - List or filter recently added items in a section.
+* [[/library/sections/&lt;key&gt;/recentlyViewed]] - List or filter recently viewed items in a section.
+* [[/library/sections/&lt;key&gt;/unwatched]] - List or filter unwatched items in a section.
