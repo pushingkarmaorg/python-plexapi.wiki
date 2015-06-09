@@ -1,8 +1,15 @@
 Thought this would be a good place to document the various API features I have found when writing this API to help others out. So without further adieu lets, begin.
 
-## Request Headers ##
+## MyPlex (hosted on plex.tv) ##
+* [[my.plexapp.com/users/sign_in.xml]] - Sign into Plex; Get an Auth Token.
+* [[plex.tv/api/resources]] - List Plex resources we can connect to.
+* [[plex.tv/api/servers]] - List Severs (possibly deprecated now, use resources above)
+
+## API Request Headers ##
 Some APIs require more parameters than others. Most all API calls require X-Plex-Token to be set in either the GET or POST arguments. You can get the token from the sign_in URL below.
 
+
+* **X-Plex-Token** - USUALLY REQUIRED; Auth token from sign_in link above.
 * **X-Plex-Platform** - Platform name, eg iOS, MacOSX, Android, LG, etc.
 * **X-Plex-Platform-Version** - OS version, eg 4.3.1, 10.6.7, 3.2.
 * **X-Plex-Provides** - One or more of {player,controller,server}.
@@ -10,12 +17,6 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * **X-Plex-Version** - Plex app version number (any string?).
 * **X-Plex-Device** - Device name and model number, eg iPhone3, Motorola XOOM.
 * **X-Plex-Client-Identifier** - UUID, SN, or other number unique per device.
-
-## MyPlex (hosted on plex.tv) ##
-* [[my.plexapp.com/users/sign_in.xml]] - Sign into Plex; Get an Auth Token.
-* [[plex.tv/api/resources]] - List Plex resources we can connect to.
-* [[plex.tv/api/servers]] - List Severs (possibly deprecated now, use resources above)
-
 ## Plex Media Server ##
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/myplex/account]] - Display myPlex account details.
