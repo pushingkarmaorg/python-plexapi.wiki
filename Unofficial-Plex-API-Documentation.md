@@ -3,13 +3,13 @@ Thought this would be a good place to document the various API features I have f
 ## Request Headers ##
 Some APIs require more parameters than others. Most all API calls require X-Plex-Token to be set in either the GET or POST arguments. You can get the token from the sign_in URL below.
 
-* X-Plex-Platform - Platform name, eg iOS, MacOSX, Android, LG, etc
-* X-Plex-Platform-Version - 
-* X-Plex-Provides
-* X-Plex-Product
-* X-Plex-Version
-* X-Plex-Device
-* X-Plex-Client-Identifier
+* **X-Plex-Platform** - Platform name, eg iOS, MacOSX, Android, LG, etc.
+* **X-Plex-Platform-Version** - OS version, eg 4.3.1, 10.6.7, 3.2.
+* **X-Plex-Provides** - One or more of {player,controller,server}.
+* **X-Plex-Product** - Plex app name, eg Laika, Plex Media Server, Media Link.
+* **X-Plex-Version** - Plex app version number (any string?).
+* **X-Plex-Device** - Device name and model number, eg iPhone3, Motorola XOOM.
+* **X-Plex-Client-Identifier** - UUID, SN, or other number unique per device.
 
 ## MyPlex (hosted on plex.tv) ##
 * [[my.plexapp.com/users/sign_in.xml]] - Sign into Plex; Get an Auth Token.
