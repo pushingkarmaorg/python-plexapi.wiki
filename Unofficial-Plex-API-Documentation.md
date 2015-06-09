@@ -71,3 +71,14 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/system/players/navigation/back/&lt;path&gt;]] - Back
 * [[/system/players/navigation/contextMenu/&lt;path&gt;]] - Context Menu
 * [[/system/players/navigation/toggleOSD/&lt;path&gt;]] - Toggle OSD
+* [[/system/players/playback/play/&lt;path&gt;]] - Play
+* [[/system/players/playback/pause/&lt;path&gt;]] - Pause
+* [[/system/players/playback/stop/&lt;path&gt;]] - Stop
+* [[/system/players/playback/stepForward/&lt;path&gt;]] - Step Forward
+* [[/system/players/playback/bigStepForward/&lt;path&gt;]] - Big Step Forward
+* [[/system/players/playback/stepBack/&lt;path&gt;]] - Step Back
+* [[/system/players/playback/bigStepBack/&lt;path&gt;]] - Big Step Back
+* [[/system/players/playback/skipNext/&lt;path&gt;]] - Skip Next
+* [[/system/players/playback/skipPrevious/&lt;path&gt;]] - Skip Prev
+* [[/system/players/playback/playMedia/&lt;path&gt;]] - Play Media
+* [[/system/players/timeline/poll]] - ???
