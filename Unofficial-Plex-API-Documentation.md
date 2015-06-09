@@ -3,12 +3,11 @@ Thought this would be a good place to document the various API features I have f
 ## First Things First ##
 Some APIs require more parameters than others. Most all API calls require X-Plex-Token to be set in either the GET or POST arguments. You can get the token from the sign_in URL below.
 
-### MyPlex ##
-Pages hosted on the plex.tv website.
+#### MyPlex (pages hosted on plex.tv) ####
 * [[my.plexapp.com/users/sign_in.xml]] - Sign into Plex; Get an Auth Token.
 * [[plex.tv/api/resources?includeHttps=1]] - List Plex resources we can connect to.
 
-### Plex Media Server ###
+#### Plex Media Server ####
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/search]] - Search for a title in all libraries.
 * [[/library]] - Root library API, not much going on here.
