@@ -57,3 +57,6 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/metadata/&lt;ratingKey&gt;/children]] - List children.
 * [[/library/metadata/&lt;ratingKey&gt;/allLeaves]] - List all episodes.
 * [[/library/metadata/&lt;ratingKey&gt;/refresh]] - Refresh library.
+
+#### Plex Client (via Plex Media Server) ####
+* [[/system/players/navigation/moveUp/&lt;path&gt;]]
