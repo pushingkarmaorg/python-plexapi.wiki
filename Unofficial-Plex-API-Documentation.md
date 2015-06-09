@@ -8,7 +8,7 @@ Thought this would be a good place to document the various API features I have f
 ## API Request Headers ##
 Some APIs require more parameters than others. The Plex Web Client tends to always send all of the headers below. Thus, I found providing all of the following has also given me good results.
 
-* **X-Plex-Token** - USUALLY REQUIRED; Auth token from sign_in link above.
+* **X-Plex-Token** - REQUIRED; Auth token from sign_in link above.
 * **X-Plex-Platform** - Platform name, eg iOS, MacOSX, Android, LG, etc.
 * **X-Plex-Platform-Version** - OS version, eg 4.3.1, 10.6.7, 3.2.
 * **X-Plex-Provides** - One or more of {player,controller,server}.
