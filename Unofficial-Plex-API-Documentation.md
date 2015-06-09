@@ -8,7 +8,6 @@ Thought this would be a good place to document the various API features I have f
 ## API Request Headers ##
 Some APIs require more parameters than others. Most all API calls require X-Plex-Token to be set in either the GET or POST arguments. You can get the token from the sign_in URL below.
 
-
 * **X-Plex-Token** - USUALLY REQUIRED; Auth token from sign_in link above.
 * **X-Plex-Platform** - Platform name, eg iOS, MacOSX, Android, LG, etc.
 * **X-Plex-Platform-Version** - OS version, eg 4.3.1, 10.6.7, 3.2.
@@ -17,6 +16,7 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * **X-Plex-Version** - Plex app version number (any string?).
 * **X-Plex-Device** - Device name and model number, eg iPhone3, Motorola XOOM.
 * **X-Plex-Client-Identifier** - UUID, SN, or other number unique per device.
+
 ## Plex Media Server ##
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/myplex/account]] - Display myPlex account details.
