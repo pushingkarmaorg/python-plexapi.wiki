@@ -12,6 +12,11 @@ Pages hosted on the plex.tv website.
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/search]] - Search for a title in all libraries.
 * [[/library]] - Root library API, not much going on here.
-* [[/library/all]] - List or filter item in all library sections.
+* [[/library/clean/bundles]] - Clean library bundles (maintenance task).
+* [[/library/optimize]] - Optimize library items (maintenance task).
+* [[/library/sections/all/refresh]] - Refresh all library items.
+* [[/library/all]] - List or filter items in all library sections.
+* [[/library/onDeck]] - List or filter on deck items in all library sections.
+* [[/library/recentlyAdded]] - List or filter recently added items in all library sections.
 * [[/library/sections]] - List all library sections (note the section ids).
 * [[/library/sections/&lt;sectionid&gt;/all]] - List or filter items in a particular section.
