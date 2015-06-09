@@ -36,7 +36,7 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/sections/&lt;key&gt;/emptyTrash]] - Empty Trash.
 * [[/library/sections/&lt;key&gt;/refresh]] - Refresh items in section.
 
-#### Movie Library Section ####
+#### Movie Section ####
 * [[/library/sections/&lt;key&gt;/actor]] - List items by actor.
 * [[/library/sections/&lt;key&gt;/country]] - List items by country.
 * [[/library/sections/&lt;key&gt;/decade]] - List items by decade.
@@ -44,7 +44,7 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/sections/&lt;key&gt;/rating]] - List items by rating.
 * [[/library/sections/&lt;key&gt;/resolution]] - List items by resolution.
 
-#### Show Library Section ####
+#### Show Section ####
 * [[/library/sections/&lt;key&gt;/recentlyViewedShows]] - List recently viewed shows.
 
 ## Videos ##
