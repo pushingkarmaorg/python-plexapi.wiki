@@ -25,3 +25,7 @@ Pages hosted on the plex.tv website.
 * [[/library/sections/&lt;key&gt;/recentlyAdded]] - List recently added items in a section.
 * [[/library/sections/&lt;key&gt;/recentlyViewed]] - List recently viewed items in a section.
 * [[/library/sections/&lt;key&gt;/unwatched]] - List unwatched items in a section.
+* [[/library/sections/&lt;key&gt;/contentRating]] - List items by content rating.
+* [[/library/sections/&lt;key&gt;/firstCharacter]] - List items by first character.
+* [[/library/sections/&lt;key&gt;/genre]] - List items by genre.
+* [[/library/sections/&lt;key&gt;/year]] - List items by year.
