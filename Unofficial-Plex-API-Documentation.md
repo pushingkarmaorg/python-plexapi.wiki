@@ -14,4 +14,4 @@ Pages hosted on the plex.tv website.
 * [[/library]] - Root library API, not much going on here.
 * [[/library/all]] - List or filter item in all library sections.
 * [[/library/sections]] - List all library sections (note the section ids).
-* [[/library/sections/<sectionid>/all]] - List or filter items in a particular section.
+* [[/library/sections/\<sectionid\>/all]] - List or filter items in a particular section.
