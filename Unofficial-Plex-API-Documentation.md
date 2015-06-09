@@ -6,7 +6,7 @@ Thought this would be a good place to document the various API features I have f
 * [[plex.tv/api/servers|myPlex Servers]] - List Severs (possibly deprecated now, use resources above)
 
 ## API Request Headers ##
-Some APIs require more parameters than others. I found providing all of the following has given me good results.
+Some APIs require more parameters than others. The Plex Web Client tends to always send all of the headers below. Thus, I found providing all of the following has also given me good results.
 
 * **X-Plex-Token** - USUALLY REQUIRED; Auth token from sign_in link above.
 * **X-Plex-Platform** - Platform name, eg iOS, MacOSX, Android, LG, etc.
