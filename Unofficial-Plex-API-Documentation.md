@@ -18,5 +18,5 @@ Pages hosted on the plex.tv website.
 * [[/library/all]] - List or filter items in all library sections.
 * [[/library/onDeck]] - List or filter on deck items in all library sections.
 * [[/library/recentlyAdded]] - List or filter recently added items in all library sections.
-* [[/library/sections]] - List all library sections (note the section ids).
-* [[/library/sections/&lt;sectionid&gt;/all]] - List or filter items in a particular section.
+* [[/library/sections]] - List all library sections (note the section keys).
+* [[/library/sections/&lt;sectionkey&gt;/all]] - List or filter items in a particular section.
