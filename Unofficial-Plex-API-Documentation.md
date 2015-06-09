@@ -9,6 +9,7 @@ Pages hosted on the plex.tv website.
 * [[plex.tv/api/resources?includeHttps=1]] - List Plex resources we can connect to.
 
 ### Plex Media Server ###
+<div style='font-size:10px'>
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/search]] - Search for a title in all libraries.
 * [[/library]] - Root library API, not much going on here.
@@ -25,3 +26,4 @@ Pages hosted on the plex.tv website.
 * [[/library/sections/&lt;key&gt;/recentlyAdded]] - List or filter recently added items in a section.
 * [[/library/sections/&lt;key&gt;/recentlyViewed]] - List or filter recently viewed items in a section.
 * [[/library/sections/&lt;key&gt;/unwatched]] - List or filter unwatched items in a section.
+</div>
