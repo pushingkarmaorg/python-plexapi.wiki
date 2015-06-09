@@ -9,21 +9,19 @@ Pages hosted on the plex.tv website.
 * [[plex.tv/api/resources?includeHttps=1]] - List Plex resources we can connect to.
 
 ### Plex Media Server ###
-<span style='font-size:10px'>
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/search]] - Search for a title in all libraries.
 * [[/library]] - Root library API, not much going on here.
 * [[/library/clean/bundles]] - Clean library bundles (maintenance task).
 * [[/library/optimize]] - Optimize library items (maintenance task).
 * [[/library/sections/all/refresh]] - Refresh all library items.
-* [[/library/all]] - List or filter items in all library sections.
-* [[/library/onDeck]] - List or filter on deck items in all library sections.
-* [[/library/recentlyAdded]] - List or filter recently added items in all library sections.
+* [[/library/all]] - List items in all library sections.
+* [[/library/onDeck]] - List on deck items in all library sections.
+* [[/library/recentlyAdded]] - List recently added items in all library sections.
 * [[/library/sections]] - List all library sections (note the section keys).
-* [[/library/sections/&lt;key&gt;/all]] - List or filter items in a section.
-* [[/library/sections/&lt;key&gt;/newest]] - List or filter newest items in a section.
-* [[/library/sections/&lt;key&gt;/onDeck]] - List or filter on deck items in a section.
-* [[/library/sections/&lt;key&gt;/recentlyAdded]] - List or filter recently added items in a section.
-* [[/library/sections/&lt;key&gt;/recentlyViewed]] - List or filter recently viewed items in a section.
-* [[/library/sections/&lt;key&gt;/unwatched]] - List or filter unwatched items in a section.
-</span>
+* [[/library/sections/&lt;key&gt;/all]] - List items in a section.
+* [[/library/sections/&lt;key&gt;/newest]] - List newest items in a section.
+* [[/library/sections/&lt;key&gt;/onDeck]] - List on deck items in a section.
+* [[/library/sections/&lt;key&gt;/recentlyAdded]] - List recently added items in a section.
+* [[/library/sections/&lt;key&gt;/recentlyViewed]] - List recently viewed items in a section.
+* [[/library/sections/&lt;key&gt;/unwatched]] - List unwatched items in a section.
