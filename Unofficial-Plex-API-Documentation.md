@@ -9,8 +9,8 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 #### Plex Media Server ####
 * [[/]] - API Root, show details of the server, who is logged in, etc.
 * [[/myplex/account]] - Display myPlex account details.
-* [[/clients]] - List connected clients.
 * [[/status/sessions]] - List currently playing items.
+* [[/clients]] - List connected clients.
 * [[/search]] - Search for a title in all libraries.
 * [[/library]] - Root library API, not much going on here.
 * [[/library/all]] - List items in all library sections.
