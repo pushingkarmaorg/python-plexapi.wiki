@@ -4,7 +4,8 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 
 ## MyPlex (hosted on plex.tv) ##
 * [[my.plexapp.com/users/sign_in.xml]] - Sign into Plex; Get an Auth Token.
-* [[plex.tv/api/resources?includeHttps=1]] - List Plex resources we can connect to.
+* [[plex.tv/api/resources]] - List Plex resources we can connect to.
+* [[plex.tv/api/servers]] - List Severs (possibly deprecated now, use resources above)
 
 ## Plex Media Server ##
 * [[/]] - API Root, show details of the server, who is logged in, etc.
