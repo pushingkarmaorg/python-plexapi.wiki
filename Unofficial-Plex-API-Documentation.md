@@ -16,8 +16,8 @@ Some APIs require more parameters than others. Most all API calls require X-Plex
 * [[/library/all]] - List items in all library sections.
 * [[/library/onDeck]] - List on deck items in all library sections.
 * [[/library/recentlyAdded]] - List recently added items in all library sections.
-* [[/library/sections/all/refresh]] - Refresh all library items.
 * [[/library/sections]] - List all library sections (note the section keys).
+* [[/library/sections/all/refresh]] - Refresh all library items.
 * [[/library/clean/bundles]] - Clean library bundles (maintenance task).
 * [[/library/optimize]] - Optimize library items (maintenance task).
 
