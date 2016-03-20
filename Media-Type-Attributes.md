@@ -1,4 +1,4 @@
-The following is a list of what attributes exist on what media types:
+The following is a list of what attributes exist on what media types. It can be better viewed here: http://pastebin.com/raw/3usn8A70
 
     addedAt                  artist    album     track     movie     show      season    episode   1402369072
     ratingKey                artist    album     track     movie     show      season    episode   29578
