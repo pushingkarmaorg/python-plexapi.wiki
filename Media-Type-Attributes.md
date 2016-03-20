@@ -1,6 +1,5 @@
 The following is a list of what attributes exist on what media types:
 
-<pre style='font-size:8px;'>
     addedAt                  artist    album     track     movie     show      season    episode   1402369072
     ratingKey                artist    album     track     movie     show      season    episode   29578
     updatedAt                artist    album     track     movie     show      season    episode   1456365839
@@ -61,4 +60,3 @@ The following is a list of what attributes exist on what media types:
     parentKey                --        album     track     --        --        season    episode   /library/metadata/22254
     primaryExtraKey          --        --        track     movie     --        --        --        /library/metadata/30790
     ratingCount              --        --        track     --        --        --        --        974972
-</pre>
