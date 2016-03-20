@@ -1,2 +1,2 @@
-[[Unofficial Plex API Documentation]]
-[[Media Type Attributes]]
+* [[Unofficial Plex API Documentation]]
+* [[Media Type Attributes]]
